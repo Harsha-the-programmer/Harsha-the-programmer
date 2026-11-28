@@ -56,7 +56,7 @@ class Harsha:
         "AI & automation",
         "Product engineering",
         "Drone technology",
-        "Financial markets"
+        "Entrepreneurship"
     ]
 
     motto = "Build. Break. Learn. Repeat."
@@ -232,33 +232,8 @@ I keep experimenting with new ideas, prototypes, integrations, and tools. Some b
 
 </div>
 
-## `05 / GITHUB.TELEMETRY`
 
-<div align="center">
-
-### LIVE ACCOUNT METRICS
-
-<p>
-  <img src="https://img.shields.io/github/followers/Harsha-the-programmer?style=for-the-badge&logo=github&label=FOLLOWERS&color=0E7490&labelColor=071426" alt="Live GitHub follower count"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/repos/Harsha-the-programmer?style=for-the-badge&logo=github&label=PUBLIC%20REPOSITORIES&color=0369A1&labelColor=071426" alt="Live public repository count"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/Harsha-the-programmer?affiliations=OWNER&style=for-the-badge&logo=github&label=STARS%20EARNED&color=0891B2&labelColor=071426" alt="Live stars on repositories owned by this account"/>
-</p>
-
-<a href="https://github.com/Harsha-the-programmer?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-OPEN_GITHUB-071426?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=071426" alt="View all repositories"/>
-</a>
-&nbsp;
-<a href="https://github.com/Harsha-the-programmer?tab=overview">
-  <img src="https://img.shields.io/badge/CONTRIBUTION_HISTORY-VIEW_ACTIVITY-071426?style=for-the-badge&logo=github&logoColor=22D3EE&labelColor=071426" alt="View GitHub contribution history"/>
-</a>
-
-</div>
-
-> **Data integrity note:** The badges above are fetched live from GitHub public-account endpoints. I have intentionally removed third-party commit totals, language percentages, and streak counters: those cards can be cached, incomplete, rate-limited, or calculated using different rules. Your official GitHub contribution calendar and activity are available on your [profile overview](https://github.com/Harsha-the-programmer?tab=overview).
-
-## `06 / ACHIEVEMENTS.LOG`
+## `05 / ACHIEVEMENTS.LOG`
 
 <table>
 <tr>
@@ -283,11 +258,10 @@ Contributed to the technology and digital infrastructure supporting a Model Unit
 </tr>
 </table>
 
-## `07 / OUTSIDE_THE_TERMINAL`
+## `06 / OUTSIDE_THE_TERMINAL`
 
 When I'm away from the editor, I'm usually exploring something new.
 
-- **Financial markets** — trading, market behaviour, and analytical thinking.
 - **Entrepreneurship** — product ideas, business models, and building things people can use.
 - **Engineering** — drones, electronics, embedded systems, and practical experimentation.
 - **Open source** — Linux, developer tooling, and learning from the community.
